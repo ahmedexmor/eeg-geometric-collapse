@@ -161,8 +161,12 @@ def plot_manifold_congruence(
         )
 
     ref = np.linspace(0.0, max_val * 1.02, 100)
-    ax.plot(ref, ref, color=PALETTE["charcoal"], linestyle=":", linewidth=1.2, label="Isometric Ideal")
-    ax.set_xlabel(r"AIRM Geodesic Distance ($d_{\mathrm{AIRM}}$)", fontsize=10, color=PALETTE["charcoal"])
+    ax.plot(
+        ref, ref, color=PALETTE["charcoal"], linestyle=":", linewidth=1.2, label="Isometric Ideal"
+    )
+    ax.set_xlabel(
+        r"AIRM Geodesic Distance ($d_{\mathrm{AIRM}}$)", fontsize=10, color=PALETTE["charcoal"]
+    )
     ax.set_ylabel(
         r"Tangent Euclidean Distance ($d_{\mathrm{Euclidean}}$)",
         fontsize=10,

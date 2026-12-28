@@ -7,7 +7,8 @@ References equations from El Badaoui et al., Signals 2026, 7(4), 76
 (DOI: 10.3390/signals7040076), Section 5 & Section 7:
 - Spatial covariance: Sigma = (1 / (T - 1)) Y Y^T in P_N (Eq. 23)
 - AIRM geodesic distance: d_AIRM(S1, S2) = ||log(S1^{-1/2} S2 S1^{-1/2})||_F (Eq. 24)
-- Tangent-space Log-Map: Log_Sref(Si) = Sref^{1/2} log(Sref^{-1/2} Si Sref^{-1/2}) Sref^{1/2} (Eq. 25)
+- Tangent-space Log-Map (Eq. 25):
+  Log_Sref(Si) = Sref^{1/2} log(Sref^{-1/2} Si Sref^{-1/2}) Sref^{1/2}
 - Log-Euclidean simplified projection (Sref = I_N): S_i = log(Sigma_i) (Eq. 26)
 - Aligned covariance (RPA-style whitening): S_i^aligned = Sref^{-1/2} S_i Sref^{-1/2} (Eq. 38)
 - Tangent-Geodesic Congruence: Pearson r between upper-triangular D_AIRM and D_Euclidean.
@@ -40,7 +41,9 @@ def ensure_spd(
     return 0.5 * (spd + spd.T)
 
 
-def _spd_power(matrix: np.ndarray, power: float, eig_floor: float = DEFAULT_EIG_FLOOR) -> np.ndarray:
+def _spd_power(
+    matrix: np.ndarray, power: float, eig_floor: float = DEFAULT_EIG_FLOOR
+) -> np.ndarray:
     spd = ensure_spd(matrix, eig_floor=eig_floor)
     eigvals, eigvecs = np.linalg.eigh(spd)
     powered = np.power(np.maximum(eigvals, eig_floor), power)

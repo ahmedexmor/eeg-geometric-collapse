@@ -3,7 +3,6 @@
 
 """Smoke tests for DiagnosticProbe, CLI --demo, plotting, and CITATION.cff."""
 
-import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -11,11 +10,10 @@ from pathlib import Path
 import torch
 import yaml
 
-REPO_ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(REPO_ROOT / "src"))
-
 from eeg_collapse.cli import main, run_demo_audit
 from eeg_collapse.wrappers import CollapsedEEGProbe, DiagnosticProbe
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
 
 
 class TestWrappersAndCLI(unittest.TestCase):
@@ -49,7 +47,9 @@ class TestWrappersAndCLI(unittest.TestCase):
         summary = run_demo_audit(seed=42, batch_size=96, dim=32, channels=16)
         self.assertLess(summary["nrui_collapsed"], 0.70)
         self.assertGreater(summary["nrui_regularized"], 0.75)
-        self.assertGreater(summary["dirichlet_regularized_last"], summary["dirichlet_collapsed_last"])
+        self.assertGreater(
+            summary["dirichlet_regularized_last"], summary["dirichlet_collapsed_last"]
+        )
         self.assertGreater(summary["congruence_aligned"], summary["congruence_unaligned"])
 
     def test_citation_cff_valid_yaml(self):
@@ -68,7 +68,9 @@ class TestWrappersAndCLI(unittest.TestCase):
             "https://orcid.org/0000-0002-1456-0661",
         ]
         self.assertEqual([a["orcid"] for a in data["authors"]], expected_orcids)
-        self.assertEqual([a["orcid"] for a in data["preferred-citation"]["authors"]], expected_orcids)
+        self.assertEqual(
+            [a["orcid"] for a in data["preferred-citation"]["authors"]], expected_orcids
+        )
         self.assertEqual(data["preferred-citation"]["journal"], "Signals")
 
 
