@@ -1,0 +1,67 @@
+cff-version: 1.2.0
+message: "If you use this diagnostic toolkit, please cite the accompanying MDPI Signals article."
+title: "eeg-geometric-collapse: Mathematical Diagnostic Toolkit for Spatiotemporal EEG Classifiers"
+type: software
+version: "0.1.0"
+date-released: "2026-08-04"
+license: Apache-2.0
+doi: "10.3390/signals7040076"
+repository-code: "https://github.com/ahmedexmor/eeg-geometric-collapse"
+authors:
+  - family-names: "El Badaoui"
+    given-names: "Ahmed"
+    orcid: "https://orcid.org/0009-0006-0365-4589"
+    affiliation: "Faculty of Sciences and Techniques, Hassan First University, Settat 26000, Morocco"
+    email: "a.elbadaoui@uhp.ac.ma"
+  - family-names: "Ben Alla"
+    given-names: "Hicham"
+    orcid: "https://orcid.org/0000-0001-9632-9246"
+    affiliation: "Faculty of Sciences and Techniques, Hassan First University, Settat 26000, Morocco"
+  - family-names: "Hilali"
+    given-names: "Manal"
+    orcid: "https://orcid.org/0009-0006-5333-0259"
+    affiliation: "Faculty of Sciences and Techniques, Hassan First University, Settat 26000, Morocco"
+  - family-names: "Ben Alla"
+    given-names: "Said"
+    orcid: "https://orcid.org/0000-0003-1089-9948"
+    affiliation: "National School for Applied Science, Hassan First University, Berrechid 26100, Morocco"
+  - family-names: "Ezzati"
+    given-names: "Abdellah"
+    orcid: "https://orcid.org/0000-0002-1456-0661"
+    affiliation: "Faculty of Sciences and Techniques, Hassan First University, Settat 26000, Morocco"
+keywords:
+  - eeg
+  - graph-neural-networks
+  - representation-collapse
+  - dirichlet-energy
+  - riemannian-geometry
+  - brain-computer-interfaces
+preferred-citation:
+  type: article
+  title: "Representation and Geometric Collapse in Spatiotemporal EEG Classifiers: A Mathematical Diagnostic Framework"
+  authors:
+    - family-names: "El Badaoui"
+      given-names: "Ahmed"
+      orcid: "https://orcid.org/0009-0006-0365-4589"
+    - family-names: "Ben Alla"
+      given-names: "Hicham"
+      orcid: "https://orcid.org/0000-0001-9632-9246"
+    - family-names: "Hilali"
+      given-names: "Manal"
+      orcid: "https://orcid.org/0009-0006-5333-0259"
+    - family-names: "Ben Alla"
+      given-names: "Said"
+      orcid: "https://orcid.org/0000-0003-1089-9948"
+    - family-names: "Ezzati"
+      given-names: "Abdellah"
+      orcid: "https://orcid.org/0000-0002-1456-0661"
+  journal: "Signals"
+  publisher:
+    name: "MDPI"
+  year: 2026
+  month: 8
+  volume: 7
+  issue: 4
+  article-number: "76"
+  doi: "10.3390/signals7040076"
+  url: "https://doi.org/10.3390/signals7040076"

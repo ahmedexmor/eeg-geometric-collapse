@@ -1,0 +1,26 @@
+eeg-geometric-collapse
+Copyright 2026 Ahmed El Badaoui and co-authors
+
+This product accompanies the peer-reviewed open-access article:
+
+  Ahmed El Badaoui, Hicham Ben Alla, Manal Hilali, Said Ben Alla, and
+  Abdellah Ezzati (2026). "Representation and Geometric Collapse in
+  Spatiotemporal EEG Classifiers: A Mathematical Diagnostic Framework."
+  Signals, 7(4), 76. https://doi.org/10.3390/signals7040076
+
+Authors and Affiliations:
+  - Ahmed El Badaoui (LAVETE Lab, Faculty of Sciences and Techniques,
+    Hassan First University, Settat 26000, Morocco; ORCID: 0009-0006-0365-4589)
+  - Hicham Ben Alla (Faculty of Sciences and Techniques,
+    Hassan First University, Settat 26000, Morocco; ORCID: 0000-0001-9632-9246)
+  - Manal Hilali (Faculty of Sciences and Techniques,
+    Hassan First University, Settat 26000, Morocco; ORCID: 0009-0006-5333-0259)
+  - Said Ben Alla (National School for Applied Science,
+    Hassan First University, Berrechid 26100, Morocco; ORCID: 0000-0003-1089-9948)
+  - Abdellah Ezzati (Faculty of Sciences and Techniques,
+    Hassan First University, Settat 26000, Morocco; ORCID: 0000-0002-1456-0661)
+
+This package distributes the standalone mathematical diagnostic toolkit,
+preprocessing utilities, statistical significance helpers, and diagnostic
+visualization routines. It does not redistribute raw third-party EEG
+datasets (DEAP, DREAMER, SEED) or separate unpublished model training code.
