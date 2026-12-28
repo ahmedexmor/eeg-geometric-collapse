@@ -28,7 +28,7 @@ This package provides the three mathematical collapse diagnostics, EEG preproces
 **Graph Dirichlet Energy** (spatial over-smoothing):
 
 ```math
-\mathcal{E}_{\mathrm{Dir}}(\mathbf{H}) = \operatorname{Tr}(\mathbf{H}^\top \mathbf{L}_{\mathrm{sym}} \mathbf{H}), \qquad \mathbf{L}_{\mathrm{sym}} = \mathbf{I}_N - \tilde{\mathbf{D}}^{-1/2}\tilde{\mathbf{A}}\tilde{\mathbf{D}}^{-1/2}
+\mathcal{E}_{\mathrm{Dir}}(\mathbf{H}) = \mathrm{Tr}(\mathbf{H}^\top \mathbf{L}_{\mathrm{sym}} \mathbf{H}), \qquad \mathbf{L}_{\mathrm{sym}} = \mathbf{I}_N - \tilde{\mathbf{D}}^{-1/2}\tilde{\mathbf{A}}\tilde{\mathbf{D}}^{-1/2}
 ```
 
 **Normalized Rank Uniformity Index (NRUI)** (dimensional collapse):
