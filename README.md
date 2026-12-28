@@ -19,11 +19,27 @@ This package provides the three mathematical collapse diagnostics, EEG preproces
 
 ## The Three Diagnostic Metrics
 
-| Metric | Module | Mathematical Definition | Collapse Threshold |
-| :--- | :--- | :--- | :--- |
-| **Graph Dirichlet Energy** | `eeg_collapse.dirichlet` | $\mathcal{E}_{\mathrm{Dir}}(\mathbf{H}) = \operatorname{Tr}(\mathbf{H}^\top \mathbf{L}_{\mathrm{sym}} \mathbf{H})$, $\mathbf{L}_{\mathrm{sym}} = \mathbf{I}_N - \tilde{\mathbf{D}}^{-1/2}\tilde{\mathbf{A}}\tilde{\mathbf{D}}^{-1/2}$ | $\mathcal{E}_{\mathrm{Dir}}(\mathbf{H}^{(l)}) < 10^{-3}$ at $l \ge 3$ (over-smoothing) |
-| **Normalized Rank Uniformity Index (NRUI)** | `eeg_collapse.nrui` | $\mathrm{NRUI}(\mathbf{Z}) = -\frac{1}{\log d}\sum_{i=1}^d p_i \log(p_i + \epsilon)$, $p_i = \mu_i / d$, $\epsilon = 10^{-8}$ | $\mathrm{NRUI} < 0.70$ (dimensional collapse; requires $B > d$) |
-| **Tangent-Geodesic Congruence** | `eeg_collapse.riemannian` | Pearson $r$ between upper-triangular $d_{\mathrm{AIRM}}(\mathbf{\Sigma}_i, \mathbf{\Sigma}_j)$ and tangent-space $\|\mathbf{S}_i - \mathbf{S}_j\|_F$ | $r_{\mathrm{congruence}} < 0.70$ (manifold distortion) |
+| Metric | Module | Collapse Threshold |
+| :--- | :--- | :--- |
+| **Graph Dirichlet Energy** | `eeg_collapse.dirichlet` | $`\mathcal{E}_{\mathrm{Dir}}(\mathbf{H}^{(l)}) < 10^{-3}`$ at $`l \ge 3`$ (over-smoothing) |
+| **Normalized Rank Uniformity Index (NRUI)** | `eeg_collapse.nrui` | $`\mathrm{NRUI} < 0.70`$ (dimensional collapse; requires $`B > d`$) |
+| **Tangent-Geodesic Congruence** | `eeg_collapse.riemannian` | $`r_{\mathrm{congruence}} < 0.70`$ (manifold distortion) |
+
+**Graph Dirichlet Energy** (spatial over-smoothing):
+
+```math
+\mathcal{E}_{\mathrm{Dir}}(\mathbf{H}) = \operatorname{Tr}(\mathbf{H}^\top \mathbf{L}_{\mathrm{sym}} \mathbf{H}), \qquad \mathbf{L}_{\mathrm{sym}} = \mathbf{I}_N - \tilde{\mathbf{D}}^{-1/2}\tilde{\mathbf{A}}\tilde{\mathbf{D}}^{-1/2}
+```
+
+**Normalized Rank Uniformity Index (NRUI)** (dimensional collapse):
+
+```math
+\mathrm{NRUI}(\mathbf{Z}) = -\frac{1}{\log d}\sum_{i=1}^{d} p_i \log(p_i + \epsilon), \qquad p_i = \frac{\mu_i}{d}, \qquad \epsilon = 10^{-8}
+```
+
+**Tangent-Geodesic Congruence** (manifold distortion):
+
+Pearson correlation $`r_{\mathrm{congruence}}`$ between upper-triangular pairwise AIRM geodesic distances $`d_{\mathrm{AIRM}}(\mathbf{\Sigma}_i, \mathbf{\Sigma}_j)`$ and tangent-space distances $`\|\mathbf{S}_i - \mathbf{S}_j\|_{\mathbf{\Sigma}_{\mathrm{ref}}}`$ (or $`\|\mathbf{S}_i - \mathbf{S}_j\|_F`$ under the Log-Euclidean map at $`\mathbf{\Sigma}_{\mathrm{ref}} = \mathbf{I}_N`$).
 
 ## Installation
 
